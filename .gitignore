@@ -1,0 +1,10 @@
+# PHP / Composer
+/vendor/
+composer.phar
+*.log
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
