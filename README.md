@@ -45,3 +45,7 @@ Refatorar código sem motivo...
 ...
 Agora sim, boa noite! (Ou bom dia?)
 ```
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
